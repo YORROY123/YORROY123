@@ -1,6 +1,6 @@
 ### Hi, I'm 林子揚 (Roy) 👋
 
-**Hardware × software.** I design PCBs with AI agents and scripts, build IoT / embedded systems (ESP32, nRF, Raspberry Pi), and fix the open-source EDA tools I run into along the way.
+**Hardware × software.** I design PCBs with AI agents and scripts, build IoT / embedded systems (ESP32, nRF, Raspberry Pi), and send fixes upstream: the Linux kernel, Raspberry Pi tools, and the open-source EDA tools I run into along the way.
 
 
 
@@ -16,16 +16,25 @@
 | [**selfhosted-llm-toolkit**](https://github.com/YORROY123/selfhosted-llm-toolkit) | Connect a self-hosted OpenAI-compatible LLM (vLLM / LiteLLM / Ollama) to coding agents, a web UI and a terminal chat. |
 | [**iot-energy-cloud**](https://github.com/YORROY123/iot-energy-cloud) | Multi-tenant IoT energy-management platform (EMQX + InfluxDB + FastAPI). |
 
+#### 🐧 Linux kernel & Raspberry Pi
+
+- **[raspberrypi/linux](https://github.com/raspberrypi/linux)**: writeback overlay plane zpos range in vc4 ([#7800](https://github.com/raspberrypi/linux/pull/7800), merged); `Reported-by` on the hevc_d log-flooding fix merged in [#7780](https://github.com/raspberrypi/linux/pull/7780)
+- **[raspberrypi/utils](https://github.com/raspberrypi/utils)**: raspinfo on current images ([#218](https://github.com/raspberrypi/utils/pull/218)), otpset on BCM2712 ([#219](https://github.com/raspberrypi/utils/pull/219)); **[rpi-eeprom](https://github.com/raspberrypi/rpi-eeprom)**: `EDITOR` with arguments ([#908](https://github.com/raspberrypi/rpi-eeprom/pull/908))
+- **Patches on the kernel mailing lists** (as Lin Tzu Yang): nvmet configfs overflow, USB gadget f_uac1, ASoC hdmi-codec, vc4 HDMI, HID multitouch, pinctrl-rp1, Raspberry Pi PiSP; `Tested-by` on configfs and v3d fixes. Bugs found on real hardware and with KASAN/lockdep in QEMU.
+- **[igt-gpu-tools](https://gitlab.freedesktop.org/drm/igt-gpu-tools)**: test fixes for Arm/vc4 KMS, reviewed by Intel maintainers
+
 #### 🌍 Open-source contributions
 
-- **[freerouting](https://github.com/freerouting/freerouting)**: CLI `-l` flag read as both language and log path ([#963](https://github.com/freerouting/freerouting/pull/963)); LLM scaffolding leaking into locale files ([#964](https://github.com/freerouting/freerouting/pull/964))
+- **[freerouting](https://github.com/freerouting/freerouting)**: 5 merged PRs, including trace neck-down ignoring the minimum width ([#974](https://github.com/freerouting/freerouting/pull/974), [#979](https://github.com/freerouting/freerouting/pull/979)) and MCP `structuredContent` ([#1020](https://github.com/freerouting/freerouting/pull/1020))
+- **[KiCad](https://gitlab.com/kicad/code/kicad)**: found that the Specctra DSN export inflates rounded-rect pads ([#25751](https://gitlab.com/kicad/code/kicad/-/work_items/25751), fixed upstream as high priority)
+- **[KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server)**: 5 merged PRs fixing routing and placement tools
 - **[FluidNC](https://github.com/bdring/FluidNC)**: swapped MISO/MOSI arguments for SPI Ethernet PHYs ([#1835](https://github.com/bdring/FluidNC/pull/1835))
 - **[easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent)**: 14 merged PRs, including the schematic-frame y-sign bug ([#238](https://github.com/zhoushoujianwork/easyeda-agent/pull/238)), a native Windows installer ([#229](https://github.com/zhoushoujianwork/easyeda-agent/pull/229)) and fixes for CI on dev versions ([#232](https://github.com/zhoushoujianwork/easyeda-agent/pull/232))
 - Bug reports to **Espressif** ([esp-eth-drivers#178](https://github.com/espressif/esp-eth-drivers/issues/178), W5500 reset timing) and **EasyEDA** ([easyeda-api-skill#18](https://github.com/easyeda/easyeda-api-skill/issues/18), extension activation)
 
 #### 🛠 Tools
 
-KiCad · EasyEDA Pro · ngspice · freerouting · Python · Go · ESP-IDF / Arduino · Zephyr (nRF) · FastAPI · MQTT · Flutter
+KiCad · EasyEDA Pro · ngspice · freerouting · C / Linux kernel · QEMU + KASAN · Python · Go · ESP-IDF / Arduino · Zephyr (nRF) · FastAPI · MQTT · Flutter
 
 ---
 
