@@ -16,6 +16,18 @@
 | [**selfhosted-llm-toolkit**](https://github.com/YORROY123/selfhosted-llm-toolkit) | Connect a self-hosted OpenAI-compatible LLM (vLLM / LiteLLM / Ollama) to coding agents, a web UI and a terminal chat. |
 | [**iot-energy-cloud**](https://github.com/YORROY123/iot-energy-cloud) | Multi-tenant IoT energy-management platform (EMQX + InfluxDB + FastAPI). |
 
+#### 🎥 In action
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/so101_arm.gif" alt="SO-ARM101 picking up an object"><br><sub><b>SO-ARM101 arm</b>: picking up and placing an object on the bench (3× speed)</sub></td>
+<td width="50%" valign="top"><img src="assets/people_flow.gif" alt="People-flow counting replay"><br><sub><b>People-flow counter</b>: YOLO11n detection + line crossing, counting people in and out of a doorway</sub></td>
+</tr>
+<tr>
+<td colspan="2"><img src="assets/so101_grasp_ui.gif" alt="SO-ARM101 grasp pipeline dashboard"><br><sub><b>SO-ARM101 grasp pipeline</b>: top-down camera → SAM 3.1 segmentation → table localisation → GraspGenX planning → 3-D digital twin → execution (4× speed)</sub></td>
+</tr>
+</table>
+
 #### 🐧 Linux kernel & Raspberry Pi
 
 - **[raspberrypi/linux](https://github.com/raspberrypi/linux)**: writeback overlay plane zpos range in vc4 ([#7800](https://github.com/raspberrypi/linux/pull/7800), merged); `Reported-by` on the hevc_d log-flooding fix merged in [#7780](https://github.com/raspberrypi/linux/pull/7780)
