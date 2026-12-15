@@ -24,9 +24,6 @@
 <td width="50%" valign="top"><img src="assets/people_flow.gif" alt="People-flow counting replay"><br><sub><b>People-flow counter</b>: YOLO11n detection + line crossing, counting people in and out of a doorway</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="assets/so101_grasp_ui.gif" alt="SO-ARM101 grasp pipeline dashboard"><br><sub><b>SO-ARM101 grasp pipeline</b>: top-down camera → SAM 3.1 segmentation → table localisation → GraspGenX planning → 3-D digital twin → execution (4× speed)</sub></td>
-</tr>
-<tr>
 <td colspan="2"><img src="assets/av_electronics_class.jpg" alt="Audio-visual electronics soldering class" width="60%"><br><sub><b>視聽電子丙級 (Audio-Visual Electronics, Level C) class</b>: hands-on soldering and bench testing of amplifier / tone-control boards</sub></td>
 </tr>
 </table>
